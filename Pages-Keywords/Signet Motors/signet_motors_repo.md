@@ -9,10 +9,11 @@ This document serves as the master data source for the Signet Motors project. It
 | Target URL | Approved Keywords |
 | :--- | :--- |
 | `https://signetmotors.co.nz/` | japanese used cars nz, used cars for sale auckland, japanese used cars for sale, sell my car auckland, used car finance nz, buy used car online Auckland, japanese import cars auckland, used cars delivered nz, second hand cars for sale in auckland nz |
-| `https://signetmotors.co.nz/trade-sell-car/` | sell my car nz, sell my car auckland |
-| `https://signetmotors.co.nz/finance-application/` | used car finance auckland, used car finance nz |
-| `https://signetmotors.co.nz/quality-cars/` | quality used cars auckland, quality used cars nz |
-| `https://signetmotors.co.nz/nz-wide-delivery/` | used cars delivered nz, used cars NZ wide |
+| `https://signetmotors.co.nz/toyota/` | toyota used cars nz, used toyota cars for sale in auckland |
+| `https://signetmotors.co.nz/lexus/` | lexus used cars nz, used lexus cars for sale in auckland |
+| `https://signetmotors.co.nz/quality-promise/` | Quality used cars services nz, quality used cars nz |
+| `https://signetmotors.co.nz/contactless-service/` | buy used cars online NZ, buy used car online Auckland |
+| `https://signetmotors.co.nz/pre-order-from-japan/` | japanese car imports nz, japanese import cars auckland |
 
 ---
 
@@ -20,19 +21,19 @@ This document serves as the master data source for the Signet Motors project. It
 
 ### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://signetmotors.co.nz/trade-sell-car/`
-  - `https://signetmotors.co.nz/finance-application/`
+  - `https://signetmotors.co.nz/toyota/`
+  - `https://signetmotors.co.nz/lexus/`
 - **2nd Web 2.0:**
-  - `https://signetmotors.co.nz/quality-cars/`
-  - `https://signetmotors.co.nz/nz-wide-delivery/`
+  - `https://signetmotors.co.nz/quality-promise/`
+  - `https://signetmotors.co.nz/contactless-service/`
 
 ### Guest Post Targets (2 Posts)
-- **1st Guest Post:** `https://signetmotors.co.nz/trade-sell-car/`
-- **2nd Guest Post:** `https://signetmotors.co.nz/finance-application/`
+- **1st Guest Post:** `https://signetmotors.co.nz/pre-order-from-japan/`
+- **2nd Guest Post:** `https://signetmotors.co.nz/toyota/`
 
 ### Article Submission Targets (2 Articles)
-- **1st Article Submission:** `https://signetmotors.co.nz/quality-cars/`
-- **2nd Article Submission:** `https://signetmotors.co.nz/nz-wide-delivery/`
+- **1st Article:** `https://signetmotors.co.nz/quality-promise/`
+- **2nd Article:** `https://signetmotors.co.nz/contactless-service/`
 
 ---
 
