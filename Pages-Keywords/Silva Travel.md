@@ -8,15 +8,24 @@ This document serves as the master data source for the Silva Travel project. It 
 
 | Target URL | Approved Keywords |
 | :--- | :--- |
-| `https://silvatravel.co.nz/` | book cheapest air tickets nz, flight deals from auckland, cheap flights from auckland |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-amritsar` | Flights From Auckland To Amritsar |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bangalore` | Flights From Auckland To Bangalore |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-qatar` | Flights From Auckland To Qatar |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-doha` | Flights From Auckland To Doha |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-jordan` | Flights From Auckland To Jordan |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-amman` | Flights From Auckland To Amman |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-somalia` | Flights From Auckland To Somalia |
-| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-mogadishu` | Flights From Auckland To Mogadishu |
+| `https://silvatravel.co.nz/` | book cheapest air tickets Auckland, flight deals from auckland, cheap flights from auckland, travel agency nz, travel agents auckland, best travel agents in auckland |
+| `https://www.google.com/maps?cid=3494269107193263420` | cheap flight tickets near me, travel agency near me, travel agency auckland, best travel agents in auckland |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-delhi` | Flights Auckland To Delhi |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-mumbai` | Flights Auckland To Mumbai |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-sri-lanka` | Cheap Flights Auckland To Sri Lanka |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-chennai` | Flights Auckland To Chennai |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-fiji` | cheap Flights tickets From Auckland To Fiji |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-ahmedabad` | cheap Flights tickets from Auckland To Ahmedabad |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-saudi-arabia` | Flights From Auckland To Saudi Arabia |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-riyadh` | Flights From Auckland To Riyadh |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bangalore` | cheap Flights From Auckland To Bangalore |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-kolkata` | cheap Flights Auckland To Kolkata |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-ethiopia` | Flights From Auckland To Ethiopia |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-addis-ababa` | Flights From Auckland To Addis Ababa |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-dire-dawa` | Flights From Auckland To Dire Dawa |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bahir-dar` | Flights From Auckland To Bahir Dar |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-perth` | Flight tickets From Auckland To Perth |
+| `https://silvatravel.co.nz/destinations/flights-from-auckland-to-melbourne` | Flight tickets From Auckland To Melbourne |
 
 ---
 
@@ -26,10 +35,10 @@ This document serves as the master data source for the Silva Travel project. It 
 
 | # | Target URL | Notes |
 | :--- | :--- | :--- |
-| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-amritsar`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-bangalore` | Flights From Auckland To Amritsar<br>Flights From Auckland To Bangalore |
-| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-qatar`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-doha` | Flights From Auckland To Qatar<br>Flights From Auckland To Doha |
-| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-jordan`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-amman` | Flights From Auckland To Jordan<br>Flights From Auckland To Amman |
-| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-somalia`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-mogadishu` | Flights From Auckland To Somalia<br>Flights From Auckland To Mogadishu |
+| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-delhi`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-mumbai` | Flights Auckland To Delhi<br>Flights Auckland To Mumbai |
+| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-sri-lanka`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-chennai` | Cheap Flights Auckland To Sri Lanka<br>Flights Auckland To Chennai |
+| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-fiji`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-ahmedabad` | cheap Flights tickets From Auckland To Fiji<br>cheap Flights tickets from Auckland To Ahmedabad |
+| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-saudi-arabia`<br>`https://silvatravel.co.nz/destinations/flights-from-auckland-to-riyadh` | Flights From Auckland To Saudi Arabia<br>Flights From Auckland To Riyadh |
 
 ---
 
@@ -37,10 +46,10 @@ This document serves as the master data source for the Silva Travel project. It 
 
 | # | Target URL | Notes |
 | :--- | :--- | :--- |
-| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bangalore` | Flights From Auckland To Bangalore |
-| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-doha` | Flights From Auckland To Doha |
-| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-amman` | Flights From Auckland To Amman |
-| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-mogadishu` | Flights From Auckland To Mogadishu |
+| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bangalore` | cheap Flights From Auckland To Bangalore |
+| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-kolkata` | cheap Flights Auckland To Kolkata |
+| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-ethiopia` | Flights From Auckland To Ethiopia |
+| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-addis-ababa` | Flights From Auckland To Addis Ababa |
 
 ---
 
@@ -48,10 +57,10 @@ This document serves as the master data source for the Silva Travel project. It 
 
 | # | Target URL | Notes |
 | :--- | :--- | :--- |
-| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-amritsar` | Flights From Auckland To Amritsar |
-| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-qatar` | Flights From Auckland To Qatar |
-| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-jordan` | Flights From Auckland To Jordan |
-| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-somalia` | Flights From Auckland To Somalia |
+| 1 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-dire-dawa` | Flights From Auckland To Dire Dawa |
+| 2 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-bahir-dar` | Flights From Auckland To Bahir Dar |
+| 3 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-perth` | Flight tickets From Auckland To Perth |
+| 4 | `https://silvatravel.co.nz/destinations/flights-from-auckland-to-melbourne` | Flight tickets From Auckland To Melbourne |
 
 ---
 
@@ -126,7 +135,7 @@ This document serves as the master data source for the Silva Travel project. It 
 
 | Property | URL | Approved Keywords |
 | :--- | :--- | :--- |
-| Google Maps / GMB | `https://www.google.com/maps?cid=3494269107193263420` | travel agency auckland, travel agents near me, best travel agents auckland, cheap flights auckland |
+| Google Maps / GMB | `https://www.google.com/maps?cid=3494269107193263420` | cheap flight tickets near me, travel agency near me, travel agency auckland, best travel agents in auckland |
 
 ---
 
