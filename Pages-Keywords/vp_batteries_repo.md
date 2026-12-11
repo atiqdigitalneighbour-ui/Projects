@@ -8,15 +8,18 @@ This document serves as the master data source for the VP Batteries project. It 
 
 | Target URL | Approved Keywords |
 | :--- | :--- |
-| `https://vpbatteries.co.nz/` | cheap car batteries nz, car battery installation nz, non diesel vehicles batteries christchurch, best american automotive batteries nz |
-| `https://vpbatteries.co.nz/product-category/accessories/` | vehicle accessories nz |
-| `https://vpbatteries.co.nz/motorcycle-motorbike/` | best motorbike battery nz |
-| `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` | best commercial vehicle batteries christchurch |
-| `https://vpbatteries.co.nz/european/` | cheap european batteries christchurch |
-| `https://vpbatteries.co.nz/standard-automotive/` | best non diesel vehicles batteries christchurch |
-| `https://vpbatteries.co.nz/product-category/american-automotive/` | cheap american automotive batteries nz |
-| `https://vpbatteries.co.nz/small-diesel/` | best small diesel batteries nz |
-| `https://vpbatteries.co.nz/product-category/stop-start-agm-efb/` | best agm & efb automotive batteries nz |
+| `https://vpbatteries.co.nz/` | car batteries christchurch, car battery christchurch, cheap car batteries christchurch, car battery replacement christchurch |
+| `https://vpbatteries.co.nz/standard-automotive/` | non diesel vehicles batteries christchurch, Standard automotive batteries christchurch, Standard automotive batteries |
+| `https://vpbatteries.co.nz/small-diesel/` | small car battery, small diesel batteries christchurch, diesel car battery christchurch |
+| `https://vpbatteries.co.nz/product-category/american-automotive/` | american automotive batteries christchurch, american automotive batteries |
+| `https://vpbatteries.co.nz/european/` | european batteries, european vehicles batteries christchurch, european batteries christchurch |
+| `https://vpbatteries.co.nz/product-category/marine/` | marine battery, marine batteries christchurch, marine batteries |
+| `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` | truck batteries, commercial batteries christchurch, commercial vehicle batteries christchurch |
+| `https://vpbatteries.co.nz/product-category/accessories/` | automotive accessories, automotive accessories christchurch, vehicle accessories |
+| `https://vpbatteries.co.nz/product-category/stop-start-agm-efb/` | agm batteries christchurch, agm & efb automotive batteries christchurch |
+| `https://vpbatteries.co.nz/product-category/motorcycle/` | motorcycle batteries christchurch, motorcycle battery christchurch, motorbike battery |
+| `https://vpbatteries.co.nz/product-category/deep-cycle/` | deep cycle batteries, deep cycle batteries christchurch, deep cycle batteries christchurch nz |
+| `https://vpbatteries.co.nz/mobile-battery-services/` | mobile battery service christchurch, car battery installation, mobile car battery replacement |
 
 ---
 
@@ -26,29 +29,29 @@ This document serves as the master data source for the VP Batteries project. It 
 
 ### Web 2.0 Targets (4 Properties)
 - **1st Web 2.0:**
-  - `https://vpbatteries.co.nz/product-category/accessories/` — vehicle accessories nz
-  - `https://vpbatteries.co.nz/motorcycle-motorbike/` — best motorbike battery nz
+  - `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` — truck batteries, commercial batteries christchurch, commercial vehicle batteries christchurch
+  - `https://vpbatteries.co.nz/mobile-battery-services/` — mobile battery service christchurch, car battery installation, mobile car battery replacement
 - **2nd Web 2.0:**
-  - `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` — best commercial vehicle batteries christchurch
-  - `https://vpbatteries.co.nz/european/` — cheap european batteries christchurch
+  - `https://vpbatteries.co.nz/motorcycle-motorbike/` — motorcycle batteries christchurch, motorcycle battery christchurch, motorbike battery
+  - `https://vpbatteries.co.nz/product-category/deep-cycle/` — deep cycle batteries, deep cycle batteries christchurch, deep cycle batteries christchurch nz
 - **3rd Web 2.0:**
-  - `https://vpbatteries.co.nz/standard-automotive/` — best non diesel vehicles batteries christchurch
-  - `https://vpbatteries.co.nz/product-category/american-automotive/` — cheap american automotive batteries nz
+  - `https://vpbatteries.co.nz/product-category/marine/` — marine battery, marine batteries christchurch, marine batteries
+  - `https://vpbatteries.co.nz/product-category/accessories/` — automotive accessories, automotive accessories christchurch, vehicle accessories
 - **4th Web 2.0:**
-  - `https://vpbatteries.co.nz/small-diesel/` — best small diesel batteries nz
-  - `https://vpbatteries.co.nz/product-category/stop-start-agm-efb/` — best agm & efb automotive batteries nz
+  - `https://vpbatteries.co.nz/standard-automotive/` — non diesel vehicles batteries christchurch, Standard automotive batteries christchurch, Standard automotive batteries
+  - `https://vpbatteries.co.nz/european/` — european batteries, european vehicles batteries christchurch, european batteries christchurch
 
 ### Guest Post Targets (4 Posts)
-- **1st Guest Post:** `https://vpbatteries.co.nz/motorcycle-motorbike/` — best motorbike battery nz
-- **2nd Guest Post:** `https://vpbatteries.co.nz/product-category/accessories/` — vehicle accessories nz
-- **3rd Guest Post:** `https://vpbatteries.co.nz/small-diesel/` — best small diesel batteries nz
-- **4th Guest Post:** `https://vpbatteries.co.nz/product-category/stop-start-agm-efb/` — best agm & efb automotive batteries nz
+- **1st Guest Post:** `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` — truck batteries, commercial batteries christchurch, commercial vehicle batteries christchurch
+- **2nd Guest Post:** `https://vpbatteries.co.nz/product-category/deep-cycle/` — deep cycle batteries, deep cycle batteries christchurch, deep cycle batteries christchurch nz
+- **3rd Guest Post:** `https://vpbatteries.co.nz/standard-automotive/` — non diesel vehicles batteries christchurch, Standard automotive batteries christchurch, Standard automotive batteries
+- **4th Guest Post:** `https://vpbatteries.co.nz/european/` — european batteries, european vehicles batteries christchurch, european batteries christchurch
 
 ### Article Submission Targets (4 Articles)
-- **1st Article:** `https://vpbatteries.co.nz/product-category/heavy-duty-truck-commercial/` — best commercial vehicle batteries christchurch
-- **2nd Article:** `https://vpbatteries.co.nz/european/` — cheap european batteries christchurch
-- **3rd Article:** `https://vpbatteries.co.nz/standard-automotive/` — best non diesel vehicles batteries christchurch
-- **4th Article:** `https://vpbatteries.co.nz/product-category/american-automotive/` — cheap american automotive batteries nz
+- **1st Article:** `https://vpbatteries.co.nz/mobile-battery-services/` — mobile battery service christchurch, car battery installation, mobile car battery replacement
+- **2nd Article:** `https://vpbatteries.co.nz/motorcycle-motorbike/` — motorcycle batteries christchurch, motorcycle battery christchurch, motorbike battery
+- **3rd Article:** `https://vpbatteries.co.nz/product-category/accessories/` — automotive accessories, automotive accessories christchurch, vehicle accessories
+- **4th Article:** `https://vpbatteries.co.nz/product-category/marine/` — marine battery, marine batteries christchurch, marine batteries
 
 ---
 
