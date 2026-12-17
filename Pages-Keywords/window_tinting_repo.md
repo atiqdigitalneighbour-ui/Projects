@@ -8,11 +8,21 @@ This document serves as the master data source for the Window Tinting project. I
 
 | Target URL | Approved Keywords |
 | :--- | :--- |
-| `https://window-tinting.co.nz/` | window film services, window tinting wanaka, window tinting services nz, best window privacy film |
-| `https://window-tinting.co.nz/window-tint-film/` | Best Window Tint Film nz |
-| `https://window-tinting.co.nz/window-frosting/` | Best Window Frosting Film nz |
-| `https://window-tinting.co.nz/tinted-windows/` | Best Tinted Windows nz |
-| `https://window-tinting.co.nz/window-tinting-wanaka/` | Window Film Wanaka nz |
+| `https://window-tinting.co.nz/` | window film services nz, window tinting wanaka, window tinting services Christchurch, best window privacy film Christchurch |
+| `https://window-tinting.co.nz/tinted-windows/` | Best Tinted Windows |
+| `https://window-tinting.co.nz/window-tint-film/` | Best Window Tint Film |
+| `https://window-tinting.co.nz/window-frosting/` | Best Window Frosting Film |
+| `https://window-tinting.co.nz/security/` | Best Window Privacy Film |
+| `https://window-tinting.co.nz/residential/` | Residential Window Tinting |
+| `https://window-tinting.co.nz/commercial/` | Commercial Window Tinting |
+| `https://window-tinting.co.nz/services/` | Window Tinting Services, Window Film Services |
+| `https://window-tinting.co.nz/window-tinting-christchurch/` | Window Tint Christchurch, Window Film Christchurch |
+| `https://window-tinting.co.nz/window-tinting-ashburton/` | Window Tinting Ashburton, Window Film Ashburton |
+| `https://window-tinting.co.nz/window-tinting-timaru/` | Window Tinting Timaru, Window Film Timaru |
+| `https://window-tinting.co.nz/window-tinting-oamaru/` | Window Tinting Oamaru, Window Film Oamaru |
+| `https://window-tinting.co.nz/window-tinting-queenstown/` | Window Tinting Queenstown, Window Film Queenstown |
+| `https://window-tinting.co.nz/window-tinting-wanaka/` | Window Tinting Wanaka, Window Film Wanaka |
+| `https://window-tinting.co.nz/window-tinting-alexandra/` | Window Tinting Alexandra, Window Film Alexandra |
 
 ---
 
@@ -22,26 +32,36 @@ This document serves as the master data source for the Window Tinting project. I
 
 ### Web 2.0 Targets
 - **1st Web 2.0:**
-  - `https://window-tinting.co.nz/window-tint-film/`
-  - `https://window-tinting.co.nz/window-frosting/`
-- **2nd Web 2.0:**
   - `https://window-tinting.co.nz/tinted-windows/`
   - `https://window-tinting.co.nz/window-tinting-wanaka/`
+- **2nd Web 2.0:**
+  - `https://window-tinting.co.nz/window-tinting-christchurch/`
+  - `https://window-tinting.co.nz/window-tint-film/`
+- **3rd Web 2.0:**
+  - `https://window-tinting.co.nz/security/`
+  - `https://window-tinting.co.nz/window-tinting-alexandra/`
+- **4th Web 2.0:**
+  - `https://window-tinting.co.nz/window-frosting/`
+  - `https://window-tinting.co.nz/window-tinting-timaru/`
 
 ### Guest Post Targets
-- **1st Guest Post:** `https://window-tinting.co.nz/tinted-windows/`
-- **2nd Guest Post:** `https://window-tinting.co.nz/window-tinting-wanaka/`
+- **1st Guest Post:** `https://window-tinting.co.nz/window-tinting-christchurch/`
+- **2nd Guest Post:** `https://window-tinting.co.nz/window-tint-film/`
+- **3rd Guest Post:** `https://window-tinting.co.nz/window-tinting-alexandra/`
+- **4th Guest Post:** `https://window-tinting.co.nz/window-frosting/`
 
 ### Article Submission Targets
-- **1st Article:** `https://window-tinting.co.nz/window-tint-film/`
-- **2nd Article:** `https://window-tinting.co.nz/window-frosting/`
+- **1st Article:** `https://window-tinting.co.nz/tinted-windows/`
+- **2nd Article:** `https://window-tinting.co.nz/security/`
+- **3rd Article:** `https://window-tinting.co.nz/window-tinting-timaru/`
+- **4th Article:** `https://window-tinting.co.nz/window-tinting-wanaka/`
 
 ---
 
 ## 3. Google My Business (GMB) Link
 
 - **GMB URL:** [https://maps.app.goo.gl/RwLC7kxCth7TfF179](https://maps.app.goo.gl/RwLC7kxCth7TfF179)
-- **Approved Keywords / Anchors:** residential window tinting near me, window tint services christchurch
+- **Approved Keywords / Anchors:** best window tinting near me, window tint services christchurch, window tinting wanaka, window privacy film Christchurch
 
 ---
 
