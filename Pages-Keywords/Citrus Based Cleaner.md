@@ -9,10 +9,13 @@ This document serves as the master data source for the Citrus Based Cleaner proj
 | Target URL | Approved Keywords |
 | :--- | :--- |
 | `https://www.citrusbasedcleaner.co.nz/` | Eco Friendly Cleaning Products, All Purpose Citrus Based Cleaning Products, NZ Made Cleaning Products, best citrus cleaning products nz |
-| `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` | best Trigger for Spray Bottle nz |
-| `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` | Biodegradable Chain Degreaser nz |
-| `https://www.citrusbasedcleaner.co.nz/shop/` | Best Cleaning Products NZ |
-| `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | Household Citrus Cleaner Concentrate nz |
+| `https://www.citrusbasedcleaner.co.nz/shop/` | Best Cleaning Products NZ, Household Cleaning Products Nz, All Purpose Cleaning Products, Versatile cleaning products |
+| `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | Multi Purpose Cleaner, Biodegradable Citrus Cleaner, Citrus Cleaner Concentrate, Household Citrus Cleaner Concentrate |
+| `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` | Chain Degreaser, Bike Chain Degreaser, Biodegradable Chain Degreaser, NZ Made Chain Degreaser |
+| `https://www.citrusbasedcleaner.co.nz/product/new-citrus-blast-concentrate/` | Citrus Based Sanitiser, Biodegradable Citrus Based Deodoriser |
+| `https://www.citrusbasedcleaner.co.nz/product/large-doodle-bug/` | Doodlebug Cleaning Pad |
+| `https://www.citrusbasedcleaner.co.nz/product/spray-bottles/` | Cleaning Spray Bottles |
+| `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` | Trigger for Spray Bottle |
 
 ---
 
@@ -22,8 +25,10 @@ This document serves as the master data source for the Citrus Based Cleaner proj
 
 | # | Target Pages (per property) | Primary Keywords |
 | :--- | :--- | :--- |
-| 1 | `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` + `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` | best Trigger for Spray Bottle nz, Biodegradable Chain Degreaser nz |
-| 2 | `https://www.citrusbasedcleaner.co.nz/shop/` + `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | Best Cleaning Products NZ, Household Citrus Cleaner Concentrate nz |
+| 1 | `https://www.citrusbasedcleaner.co.nz/shop/` + `https://www.citrusbasedcleaner.co.nz/product/large-doodle-bug/` | |
+| 2 | `https://www.citrusbasedcleaner.co.nz/product/spray-bottles/` + `https://www.citrusbasedcleaner.co.nz/product/new-citrus-blast-concentrate/` | |
+| 3 | `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` + `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` | |
+| 4 | `https://www.citrusbasedcleaner.co.nz/product-category/accessories-replacement/` + `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | |
 
 ---
 
@@ -31,8 +36,10 @@ This document serves as the master data source for the Citrus Based Cleaner proj
 
 | # | Target URL | Primary Keyword |
 | :--- | :--- | :--- |
-| 1 | `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` | Biodegradable Chain Degreaser nz |
-| 2 | `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | Household Citrus Cleaner Concentrate nz |
+| 1 | `https://www.citrusbasedcleaner.co.nz/product/spray-bottles/` | |
+| 2 | `https://www.citrusbasedcleaner.co.nz/product/new-citrus-blast-concentrate/` | |
+| 3 | `https://www.citrusbasedcleaner.co.nz/product-category/accessories-replacement/` | |
+| 4 | `https://www.citrusbasedcleaner.co.nz/product/large-doodle-bug/` | |
 
 ---
 
@@ -40,8 +47,10 @@ This document serves as the master data source for the Citrus Based Cleaner proj
 
 | # | Target URL | Primary Keyword |
 | :--- | :--- | :--- |
-| 1 | `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` | best Trigger for Spray Bottle nz |
-| 2 | `https://www.citrusbasedcleaner.co.nz/shop/` | Best Cleaning Products NZ |
+| 1 | `https://www.citrusbasedcleaner.co.nz/shop/` | |
+| 2 | `https://www.citrusbasedcleaner.co.nz/product/ciitrus-based-cleaner/` | |
+| 3 | `https://www.citrusbasedcleaner.co.nz/product/chain-degreaser/` | |
+| 4 | `https://www.citrusbasedcleaner.co.nz/product/replacement-triggers-for-spray-bottle/` | |
 
 ---
 
@@ -108,4 +117,4 @@ This document serves as the master data source for the Citrus Based Cleaner proj
 
 | Type | Link | Approved Keywords |
 | :--- | :--- | :--- |
-| GMB Listing | `https://www.google.com/maps?cid=995498357254667210` | best cleaning products near me, bike chain degreaser Christchurch |
+| GMB Listing | `https://www.google.com/maps?cid=995498357254667210` | best cleaning products Christchurch, bike chain degreaser Christchurch, multi purpose cleaner Christchurch, versatile cleaning products Christchurch |
