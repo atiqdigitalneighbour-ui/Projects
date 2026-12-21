@@ -8,38 +8,57 @@ This document serves as the master data source for the Fencing Industries projec
 
 | Target URL | Approved Keywords |
 | :--- | :--- |
-| `https://www.fencingindustries.co.nz` | fencing services nz, fencing services christchurch, fence contractors nz, Boundary Fence Canterbuty, Commercial Fencing nz |
-| `https://www.fencingindustries.co.nz/sectors/educational` | School boundary Fencing Canterbury |
-| `https://www.fencingindustries.co.nz/products-services/sports-fencing` | Tennis court fencing Canterbury |
-| `https://www.fencingindustries.co.nz/sectors/high-security-military` | Prison Security Fencing Canterbury |
-| `https://www.fencingindustries.co.nz/products-services/panel-fencing` | best Panel Fencing in Canterbury |
+| `https://www.fencingindustries.co.nz` | fencing services nz, fencing services christchurch, fence contractors nz, Boundary Fence Canterbuty, Commercial Fencing nz, Fence Contractors Canterbury, Fence Contractors, Fencing Contractors, Fencing installers |
+| `https://www.fencingindustries.co.nz/sectors/infrastructure` | High Security Fences, Substation Fencing |
+| `https://www.fencingindustries.co.nz/sectors/industrial` | Commercial Fencing, Internal Fencing, Industrial Fencing |
+| `https://www.fencingindustries.co.nz/sectors/high-security-military` | Military Fencing, Military Fences, Prison Security Fencing |
+| `https://www.fencingindustries.co.nz/sectors/educational` | School Fencing |
+| `https://www.fencingindustries.co.nz/sectors/sports` | Sports Fences |
+| `https://www.fencingindustries.co.nz/projects` | Perimeter Fencing Canterbury, Perimeter Fencing, Boundary Fence Canterbuty, Boundary Fence |
+| `https://www.fencingindustries.co.nz/products-services` | Fencing Services Christchurch |
+| `https://www.fencingindustries.co.nz/products-services/gates` | Automatic Gates Canterbury, Automatic Gates, Custom Fabricated Gates, Sliding Gates Canterbury, Sliding Gates |
+| `https://www.fencingindustries.co.nz/products-services/security-fencing` | Security Fencing, Chain Link Fencing, Chain Link Fences |
+| `https://www.fencingindustries.co.nz/products-services/sports-fencing` | Sports Fencing, Tennis court fence |
+| `https://www.fencingindustries.co.nz/products-services/panel-fencing` | Panel Fencing Canterbury, Panel Fencing |
+| `https://www.fencingindustries.co.nz/products-services/timber-post-rail` | Timber Post Rail Fencing |
+| `https://www.fencingindustries.co.nz/products-services/bollards-safety-rails` | Bollards Safety Rails |
 
 ---
 
 ## 2. Campaign Target Assignments
 
-### Web 2.0 Targets (2 Properties)
+### Web 2.0 Targets (4 Properties)
 - **1st Web 2.0:**
-  - `https://www.fencingindustries.co.nz/sectors/educational`
-  - `https://www.fencingindustries.co.nz/products-services/sports-fencing`
-- **2nd Web 2.0:**
-  - `https://www.fencingindustries.co.nz/sectors/high-security-military`
+  - `https://www.fencingindustries.co.nz/products-services/security-fencing`
   - `https://www.fencingindustries.co.nz/products-services/panel-fencing`
+- **2nd Web 2.0:**
+  - `https://www.fencingindustries.co.nz/products-services/gates`
+  - `https://www.fencingindustries.co.nz/products-services/timber-post-rail`
+- **3rd Web 2.0:**
+  - `https://www.fencingindustries.co.nz/products-services/bollards-safety-rails`
+  - `https://www.fencingindustries.co.nz/sectors/infrastructure`
+- **4th Web 2.0:**
+  - `https://www.fencingindustries.co.nz/sectors/industrial`
+  - `https://www.fencingindustries.co.nz/sectors/sports`
 
-### Guest Post Targets (2 Posts)
-- **1st Guest Post:** `https://www.fencingindustries.co.nz/sectors/high-security-military`
-- **2nd Guest Post:** `https://www.fencingindustries.co.nz/products-services/panel-fencing`
+### Guest Post Targets (4 Posts)
+- **1st Guest Post:** `https://www.fencingindustries.co.nz/sectors/industrial`
+- **2nd Guest Post:** `https://www.fencingindustries.co.nz/sectors/sports`
+- **3rd Guest Post:** `https://www.fencingindustries.co.nz/products-services/gates`
+- **4th Guest Post:** `https://www.fencingindustries.co.nz/products-services/timber-post-rail`
 
-### Article Submission Targets (2 Articles)
-- **1st Article:** `https://www.fencingindustries.co.nz/sectors/educational`
-- **2nd Article:** `https://www.fencingindustries.co.nz/products-services/sports-fencing`
+### Article Submission Targets (4 Articles)
+- **1st Article:** `https://www.fencingindustries.co.nz/products-services/bollards-safety-rails`
+- **2nd Article:** `https://www.fencingindustries.co.nz/sectors/infrastructure`
+- **3rd Article:** `https://www.fencingindustries.co.nz/products-services/security-fencing`
+- **4th Article:** `https://www.fencingindustries.co.nz/products-services/panel-fencing`
 
 ---
 
 ## 3. Google My Business (GMB) Link
 
 - **GMB URL:** [https://www.google.com/maps?cid=7678028220817432282](https://www.google.com/maps?cid=7678028220817432282)
-- **Approved Keywords:** Boundary Fence Canterbuty, Commercial Fencing nz
+- **Approved Keywords:** Boundary Fence Canterbuty, Commercial Fencing nz, Automatic gates near me
 
 ---
 
