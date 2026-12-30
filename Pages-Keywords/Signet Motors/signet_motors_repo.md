@@ -9,11 +9,14 @@ This document serves as the master data source for the Signet Motors project. It
 | Target URL | Approved Keywords |
 | :--- | :--- |
 | `https://signetmotors.co.nz/` | japanese used cars nz, used cars for sale auckland, japanese used cars for sale, sell my car auckland, used car finance nz, buy used car online Auckland, japanese import cars auckland, used cars delivered nz, second hand cars for sale in auckland nz |
-| `https://signetmotors.co.nz/toyota/` | toyota used cars nz, used toyota cars for sale in auckland |
-| `https://signetmotors.co.nz/lexus/` | lexus used cars nz, used lexus cars for sale in auckland |
-| `https://signetmotors.co.nz/quality-promise/` | Quality used cars services nz, quality used cars nz |
+| `https://signetmotors.co.nz/trades/` | sell my car auckland, sell my car nz, trade in car nz |
+| `https://signetmotors.co.nz/finance/` | used car finance nz, used car finance auckland |
+| `https://signetmotors.co.nz/quality-promise/` | quality used cars auckland, quality used cars nz, Quality used cars services nz |
+| `https://signetmotors.co.nz/nz-wide-delivery/` | used cars delivered nz, used cars NZ wide |
 | `https://signetmotors.co.nz/contactless-service/` | buy used cars online NZ, buy used car online Auckland |
-| `https://signetmotors.co.nz/pre-order-from-japan/` | japanese car imports nz, japanese import cars auckland |
+| `https://signetmotors.co.nz/pre-order-from-japan/` | japanese import cars auckland, japanese car imports nz |
+| `https://signetmotors.co.nz/toyota/` | toyota used cars nz, toyota prius used cars, toyota yaris used cars, used toyota cars for sale in auckland |
+| `https://signetmotors.co.nz/lexus/` | lexus used cars nz, used cars lexus is250, lexus is300 used cars for sale, used lexus cars for sale in auckland |
 
 ---
 
@@ -21,19 +24,19 @@ This document serves as the master data source for the Signet Motors project. It
 
 ### Web 2.0 Targets (2 Properties)
 - **1st Web 2.0:**
-  - `https://signetmotors.co.nz/toyota/`
-  - `https://signetmotors.co.nz/lexus/`
+  - `https://signetmotors.co.nz/pre-order-from-japan/`
+  - `https://signetmotors.co.nz/nz-wide-delivery/`
 - **2nd Web 2.0:**
-  - `https://signetmotors.co.nz/quality-promise/`
-  - `https://signetmotors.co.nz/contactless-service/`
+  - `https://signetmotors.co.nz/finance/`
+  - `https://signetmotors.co.nz/trades/`
 
 ### Guest Post Targets (2 Posts)
-- **1st Guest Post:** `https://signetmotors.co.nz/pre-order-from-japan/`
-- **2nd Guest Post:** `https://signetmotors.co.nz/toyota/`
+- **1st Guest Post:** `https://signetmotors.co.nz/finance/`
+- **2nd Guest Post:** `https://signetmotors.co.nz/trades/`
 
 ### Article Submission Targets (2 Articles)
-- **1st Article:** `https://signetmotors.co.nz/quality-promise/`
-- **2nd Article:** `https://signetmotors.co.nz/contactless-service/`
+- **1st Article:** `https://signetmotors.co.nz/pre-order-from-japan/`
+- **2nd Article:** `https://signetmotors.co.nz/nz-wide-delivery/`
 
 ---
 
